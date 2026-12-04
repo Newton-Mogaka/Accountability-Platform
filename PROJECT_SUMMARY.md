@@ -4,7 +4,7 @@
 
 ---
 
-## 🎯 The Problem We're Solving
+## The Problem We're Solving
 
 **In simple terms:** Nyeri County residents (and Kenyans in general) have a hard time finding out how their tax money is actually spent. Government budgets, constituency development funds (NG-CDF), and audit reports exist, but they're scattered across different websites, published as hard-to-read PDFs, and written in technical language that only accountants understand.
 
@@ -17,7 +17,7 @@
 
 ---
 
-## 📊 Where the Data Comes From
+## Where the Data Comes From
 
 All data on this platform comes from **official public sources** — nothing is secret or leaked. We collect and organize what's already published by:
 
@@ -32,7 +32,7 @@ All data on this platform comes from **official public sources** — nothing is 
 
 ---
 
-## 🏗️ How the Platform Is Organized
+## How the Platform Is Organized
 
 Think of it as a **digital filing cabinet** with four main drawers:
 
@@ -70,7 +70,7 @@ Think of it as a **digital filing cabinet** with four main drawers:
 
 ---
 
-## 🤖 The AI Layer — What It Does (and Doesn't Do)
+## The AI Layer — What It Does (and Doesn't Do)
 
 ### What It Does
 1. **Pattern Detection (GNN Model)** — A Graph Neural Network looks at how entities (constituencies, departments, years) connect to each other. It learns "normal" patterns and flags nodes that behave unusually — like a constituency with 5x more audit findings than peers in the same year.
@@ -100,7 +100,7 @@ The system doesn't rely on just one AI technique — it combines three, so a fin
 
 ---
 
-## 📈 The Accountability Score — How It's Calculated
+## The Accountability Score — How It's Calculated
 
 Every leader (Governor + 6 MPs) gets a **0–100 score**. Higher = better accountability track record.
 
@@ -183,7 +183,7 @@ The admin panel (`/admin`) is a **separate, password-protected area** for platfo
 
 ---
 
-## 🔄 The Data Lifecycle — From Source to Screen
+## The Data Lifecycle — From Source to Screen
 
 ```
 ┌─────────────────┐     ┌──────────────────┐     ┌─────────────────┐
@@ -221,7 +221,7 @@ The admin panel (`/admin`) is a **separate, password-protected area** for platfo
 
 ---
 
-## 🔒 Security & Privacy
+## Security & Privacy
 
 | Aspect | Approach |
 |--------|----------|
@@ -234,7 +234,7 @@ The admin panel (`/admin`) is a **separate, password-protected area** for platfo
 
 ---
 
-## 📦 Technical Stack (For Context)
+## Technical Stack (For Context)
 
 | Layer | Technology | Why |
 |-------|------------|-----|
@@ -249,7 +249,7 @@ The admin panel (`/admin`) is a **separate, password-protected area** for platfo
 
 ---
 
-## 🚀 Future Enhancements (Roadmap)
+## Future Enhancements (Roadmap)
 
 | Priority | Feature | Why |
 |----------|---------|-----|
@@ -263,7 +263,7 @@ The admin panel (`/admin`) is a **separate, password-protected area** for platfo
 
 ---
 
-## 🤝 How to Contribute / Extend
+## How to Contribute / Extend
 
 This is an **open civic-tech project**. You can help by:
 
@@ -277,7 +277,7 @@ This is an **open civic-tech project**. You can help by:
 
 ---
 
-## 📞 Questions?
+## Questions?
 
 This platform was built as a **final-year civic technology project** with the goal of making Nyeri County's public financial records easier to find, understand, and investigate.
 
